@@ -1,0 +1,24 @@
+.root {
+	width: 100%;
+	padding: 21.5px;
+	border-radius: 20px;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+.primary {
+	background-color: #ff6600;
+	color: white;
+}
+
+.primary:hover {
+	background-color: #ff9832;
+}
+
+.primary:active {
+	background-color: #cd3400;
+}
+
+.primary:disabled {
+	background-color: #c0c0c0;
+}

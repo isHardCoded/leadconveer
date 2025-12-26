@@ -1,0 +1,54 @@
+.root {
+	padding-top: 7.125rem;
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+
+.wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+
+.content {
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+
+.title {
+	font-size: clamp(3rem, 5vw + 1rem, 5rem);
+	font-weight: bold;
+	line-height: 1;
+}
+
+.subtitle span {
+	font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.subtitle {
+	display: flex;
+	align-items: center;
+	gap: 1.25rem;
+}
+
+.button {
+	max-width: 50rem;
+	font-size: clamp(1.25rem, 2vw + 0.25rem, 1.5rem);
+	width: 100%;
+}
+
+@media (max-width: 768px) {
+	.wrapper {
+		flex-direction: column;
+		gap: 2rem;
+	}
+
+	.button {
+		max-width: 38.125rem;
+	}
+
+	.root {
+		padding-top: 4rem;
+	}
+}
